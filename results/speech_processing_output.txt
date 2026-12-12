@@ -1,0 +1,6 @@
+== Pitch ==  autocorrelation estimate 121.2 Hz (true 120 Hz)
+
+== Formants by 8th-order LPC ==  estimated [ 725. 1090. 2437.] Hz (resonators were set at 730, 1090, 2440 Hz)
+
+== MFCC ==  36 frames x 13 coefficients; mean of coefficients 1 to 4: [-22.28   4.84  -9.8   -3.96]
+Short-time energy mean 24.67, zero-crossing rate mean 0.190

@@ -1,0 +1,18 @@
+== Enhancement ==
+Dark image (gamma 2.5): mean 0.287, std 0.239 -> after histogram equalisation: mean 0.521, std 0.266
+
+== Noise removal (PSNR in dB against the clean image) ==
+Gaussian noise: noisy 20.43 | mean 3x3 26.53 | gaussian s=1 27.20 | median 3x3 25.73
+Salt and pepper: noisy 17.00 | mean 3x3 24.33 | median 3x3 30.04  (median is best here)
+
+== Edges ==  Sobel max 3.65, Canny marks 2.8% of pixels as edges
+
+== Segmentation ==  Otsu threshold = 0.417; 25 connected objects found after opening, hole filling, and removing blobs over 5000 pixels (the shaded background). The image has 24 coins, and one is split into two pieces by a bright patch, hence 25
+Object areas (pixels), first 6: [2536, 1681, 1641, 1433, 1139, 1131]
+
+== Frequency domain ==  Ideal low-pass (radius 40) keeps 98.8% of the energy
+
+== DCT block compression (8x8, keep low-frequency coefficients) ==
+keep  6 of 64 coefficients per block (9% of data): PSNR 27.34 dB
+keep 15 of 64 coefficients per block (23% of data): PSNR 30.47 dB
+keep 36 of 64 coefficients per block (56% of data): PSNR 35.24 dB
